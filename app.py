@@ -75,7 +75,7 @@ html, body, [class*="css"] {
 }
 
 .hero p {
-    color: black;
+    color: #121212;
     margin-bottom: 0;
 }
 
@@ -116,7 +116,7 @@ html, body, [class*="css"] {
 }
 
 .info-box {
-    background: aqua;
+    background: #121212;
     padding: 18px;
     border-radius: 14px;
     border-left: 5px solid #2e8b57;
@@ -125,7 +125,7 @@ html, body, [class*="css"] {
 
 .stButton > button {
     background: #28734c;
-    color: aqua;
+    color: #121212;
     border: none;
     border-radius: 10px;
     font-weight: 700;
