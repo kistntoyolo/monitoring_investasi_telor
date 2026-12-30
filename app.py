@@ -45,7 +45,7 @@ html, body, [class*="css"] {
 }
 
 [data-testid="stSidebar"] * {
-    color: white !important;
+    color: #ECFEFF !important;
 }
 
 [data-testid="stSidebar"] hr {
@@ -68,7 +68,7 @@ html, body, [class*="css"] {
 }
 
 .hero h1 {
-    color: white;
+    color: #ECFEFF;
     font-size: 30px;
     font-weight: 800;
     margin-bottom: 8px;
@@ -80,7 +80,7 @@ html, body, [class*="css"] {
 }
 
 .metric-card {
-    background: aqua;
+    background: #ECFEFF;
     padding: 20px;
     border-radius: 16px;
     border: 1px solid #e5ece5;
