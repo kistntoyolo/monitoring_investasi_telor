@@ -108,7 +108,7 @@ html, body, [class*="css"] {
 }
 
 .section-title {
-    color: #173e2b;
+    color: black;
     font-size: 21px;
     font-weight: 800;
     margin-top: 20px;
@@ -143,7 +143,7 @@ html, body, [class*="css"] {
 }
 
 .stTabs [data-baseweb="tab"] {
-    background: white;
+    background: black;
     border-radius: 9px;
     padding: 12px 18px;
     font-weight: 600;
@@ -151,7 +151,7 @@ html, body, [class*="css"] {
 
 .stTabs [aria-selected="true"] {
     background: #dcefe2 !important;
-    color: #174d33 !important;
+    color: #black !important;
 }
 
 div[data-testid="stDataFrame"] {
