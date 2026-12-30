@@ -75,7 +75,7 @@ html, body, [class*="css"] {
 }
 
 .hero p {
-    color: #d8eee0;
+    color: black;
     margin-bottom: 0;
 }
 
