@@ -32,14 +32,18 @@ st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
+/* FONT DAN WARNA DASAR */
 html, body, [class*="css"] {
     font-family: 'Inter', sans-serif;
+    color: #000000;
 }
 
 .stApp {
     background: #ECFEFF;
+    color: #000000;
 }
 
+/* SIDEBAR TETAP HIJAU */
 [data-testid="stSidebar"] {
     background: linear-gradient(180deg, #123c2b, #1d5b3d);
 }
@@ -52,12 +56,14 @@ html, body, [class*="css"] {
     border-color: rgba(255,255,255,.2);
 }
 
+/* AREA KONTEN */
 .main .block-container {
     padding-top: 1.5rem;
     padding-bottom: 3rem;
     max-width: 1450px;
 }
 
+/* HERO */
 .hero {
     background: linear-gradient(110deg, #123c2b, #28734c);
     padding: 30px;
@@ -75,57 +81,66 @@ html, body, [class*="css"] {
 }
 
 .hero p {
-    color: #121212;
+    color: #ECFEFF;
     margin-bottom: 0;
 }
 
+/* KARTU METRIK */
 .metric-card {
     background: #ECFEFF;
     padding: 20px;
     border-radius: 16px;
-    border: 1px solid #e5ece5;
-    box-shadow: 0 4px 15px rgba(0,0,0,.035);
+    border: 1px solid #a5dfe3;
+    box-shadow: 0 4px 15px rgba(0,0,0,.06);
     min-height: 125px;
 }
 
 .metric-label {
-    color: #718176;
+    color: #000000;
     font-size: 13px;
-    font-weight: 600;
+    font-weight: 700;
     margin-bottom: 12px;
 }
 
 .metric-value {
-    color: #173e2b;
+    color: #000000;
     font-size: 25px;
     font-weight: 800;
 }
 
 .metric-note {
-    color: #849187;
+    color: #333333;
     font-size: 12px;
     margin-top: 7px;
 }
 
+/* JUDUL BAGIAN */
 .section-title {
-    color: black;
+    color: #000000;
     font-size: 21px;
     font-weight: 800;
     margin-top: 20px;
     margin-bottom: 15px;
 }
 
+/* KOTAK INFORMASI */
 .info-box {
-    background: #121212;
+    background: #BFF7F5;
+    color: #000000;
     padding: 18px;
     border-radius: 14px;
     border-left: 5px solid #2e8b57;
     margin-bottom: 12px;
 }
 
+.info-box * {
+    color: #000000;
+}
+
+/* TOMBOL TETAP HIJAU */
 .stButton > button {
     background: #28734c;
-    color: #121212;
+    color: #FFFFFF;
     border: none;
     border-radius: 10px;
     font-weight: 700;
@@ -134,36 +149,72 @@ html, body, [class*="css"] {
 
 .stButton > button:hover {
     background: #174d33;
-    color: aqua;
+    color: #FFFFFF;
     border: none;
 }
 
+/* TAB */
 .stTabs [data-baseweb="tab-list"] {
     gap: 8px;
 }
 
 .stTabs [data-baseweb="tab"] {
-    background: black;
+    background: #BFF7F5;
+    color: #000000;
     border-radius: 9px;
     padding: 12px 18px;
-    font-weight: 600;
+    font-weight: 700;
+}
+
+.stTabs [data-baseweb="tab"] p {
+    color: #000000;
 }
 
 .stTabs [aria-selected="true"] {
-    background: #dcefe2 !important;
-    color: #black !important;
+    background: #A5EDEB !important;
+    color: #000000 !important;
 }
 
+/* TABEL */
 div[data-testid="stDataFrame"] {
     border-radius: 12px;
     overflow: hidden;
 }
 
+/* INPUT DAN FORM */
+.stTextInput label,
+.stNumberInput label,
+.stDateInput label,
+.stSelectbox label,
+.stTextArea label,
+.stRadio label,
+.stCheckbox label {
+    color: #000000 !important;
+    font-weight: 600;
+}
+
+.stTextInput input,
+.stNumberInput input,
+.stDateInput input,
+.stTextArea textarea,
+.stSelectbox div[data-baseweb="select"] {
+    color: #000000 !important;
+}
+
+/* TEKS UMUM DI KONTEN */
+.main .block-container p,
+.main .block-container label,
+.main .block-container li,
+.main .block-container span {
+    color: #000000;
+}
+
+/* FOOTER */
 footer {
     visibility: hidden;
 }
-
 </style>
+
 """, unsafe_allow_html=True)
 
 if __name__ == "__main__":
