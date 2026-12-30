@@ -37,7 +37,7 @@ html, body, [class*="css"] {
 }
 
 .stApp {
-    background: #f4f7f2;
+    background: #ECFEFF;
 }
 
 [data-testid="stSidebar"] {
@@ -80,7 +80,7 @@ html, body, [class*="css"] {
 }
 
 .metric-card {
-    background: white;
+    background: aqua;
     padding: 20px;
     border-radius: 16px;
     border: 1px solid #e5ece5;
@@ -116,7 +116,7 @@ html, body, [class*="css"] {
 }
 
 .info-box {
-    background: white;
+    background: aqua;
     padding: 18px;
     border-radius: 14px;
     border-left: 5px solid #2e8b57;
@@ -125,7 +125,7 @@ html, body, [class*="css"] {
 
 .stButton > button {
     background: #28734c;
-    color: white;
+    color: aqua;
     border: none;
     border-radius: 10px;
     font-weight: 700;
@@ -134,7 +134,7 @@ html, body, [class*="css"] {
 
 .stButton > button:hover {
     background: #174d33;
-    color: white;
+    color: aqua;
     border: none;
 }
 
