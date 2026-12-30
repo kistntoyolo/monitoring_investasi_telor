@@ -10,25 +10,15 @@ def secret(k, default=""):
     try: return st.secrets.get(k, default)
     except Exception: return default
 
-password = secret("APP_PASSWORD")
-if not password:
-    st.error("Atur APP_PASSWORD pada Streamlit Cloud → App settings → Secrets.")
-    st.stop()
-if not st.session_state.get("login"):
-    st.title("🥚 Monitoring Investasi Paket 2")
-    with st.form("login"):
-        p = st.text_input("Password aplikasi", type="password")
-        if st.form_submit_button("Masuk", type="primary"):
-            if p == password:
-                st.session_state.login = True
-                st.rerun()
-            else: st.error("Password salah.")
-    st.stop()
+
 
 @st.cache_resource
 def dbconn():
-    u, k = secret("SUPABASE_URL"), secret("SUPABASE_KEY")
-    return create_client(u,k) if u and k else None
+    u = st.secrets["SUPABASE_URL"]
+    k = st.secrets["SUPABASE_KEY"]
+    return create_client(u, k)
+
+db = dbconn()
 
 db = dbconn()
 def load(table):
